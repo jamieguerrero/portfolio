@@ -94,15 +94,15 @@ export const projects: Project[] = [
     links: [],
   },
   {
-    slug: "lumilipad",
-    title: "Lumilipad",
+    slug: "lumipad",
+    title: "Lumipad",
     blurb:
-      'CLI tool to scaffold and deploy static sites to Netlify in one command. "Lumilipad" is Tagalog for "flying." Handles GitHub repo creation, Netlify deploys, custom subdomains, and SSR apps.',
-    image: "/projects/lumilipad.png",
+      'CLI tool to scaffold and deploy static sites to Netlify in one command. "Lumipad" is Tagalog for "flying." Handles GitHub repo creation, Netlify deploys, custom subdomains, and SSR apps.',
+    image: "/projects/lumipad.png",
     tags: ["Node.js", "CLI", "Netlify", "DevEx"],
     links: [
-      { label: "GitHub", url: "https://github.com/jamieguerrero/lumilipad" },
-      { label: "npm", url: "https://www.npmjs.com/package/@jamieguerrero/lumilipad" },
+      { label: "GitHub", url: "https://github.com/jamieguerrero/lumipad" },
+      { label: "npm", url: "https://www.npmjs.com/package/@jamieguerrero/lumipad" },
     ],
   },
 ];
